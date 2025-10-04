@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-marrom fixed-top shadow">
+  <div class="container">
+    <a class="navbar-brand" href="#">Portfólio de Atividades do Semestre</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#portfolio">Atividades</a></li>
+        <li class="nav-item"><a class="nav-link" href="#comentarios">Comentários</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section id="hero" class="vh-80 d-flex align-items-center" style="background-image: url('img/fundo.jpg'); background-size: cover; background-position: center;">
+    <div class="container text-center text-dark">
+        <h1 class="display-4 fw-bold">Olá, Seja Bem vindo ao meu Portifólio</h1>
+        <p class="lead mt-3">Sou a Ana Beatriz Lopes aluna do 3º ano do médio, da turma do Sesi, apaixonada por Jesus, viagens, doces e animais. Aqui você conhecerá alguns dos meus trabalhos feitos no Curso de Desenvolvimento de Sistemas.</p>
+    </div>
+</section>
+
+<section id="portfolio" class="py-5">
+  <div class="container">
+    <h2 class="mb-4 text-center">Venha conhecer alguns dos meus trabalhos!</h2>
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card shadow-sm h-100">
+          <img src="img/Elaborandotestes.jpg" class="card-img-top img-hover" alt="Atividade 1">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Elaborando Testes</h5>
+            <p class="card-text">Breve descrição da atividade 1</p>
+            <button class="btn btn-marrom mt-auto" data-bs-toggle="modal" data-bs-target="#modal1">Ver detalhes</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow-sm h-100">
+          <img src="img/cronograma tcc.jpg" class="card-img-top img-hover" alt="Atividade 2">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Cronograma TCC</h5>
+            <p class="card-text">Breve descrição da atividade 2</p>
+            <button class="btn btn-marrom mt-auto" data-bs-toggle="modal" data-bs-target="#modal2">Ver detalhes</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow-sm h-100">
+          <img src="img/ViagensdosSonhos.jpg" class="card-img-top img-hover" alt="Atividade 3">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Viagens do Sonho</h5>
+            <p class="card-text">Breve descrição da atividade 3.</p>
+            <button class="btn btn-marrom mt-auto" data-bs-toggle="modal" data-bs-target="#modal3">Ver detalhes</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow-sm h-100">
+          <img src="img/sistema de cadastro- aula 3.jpg" class="card-img-top img-hover" alt="Atividade 4">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Sistema de Cadastro</h5>
+            <p class="card-text">Breve descrição da atividade 4.</p>
+            <button class="btn btn-marrom mt-auto" data-bs-toggle="modal" data-bs-target="#modal4">Ver detalhes</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow-sm h-100">
+          <img src="img/Fitclass.jpg" class="card-img-top img-hover" alt="Atividade 5">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Site Academia</h5>
+            <p class="card-text">Breve descrição da atividade 5.</p>
+            <button class="btn btn-marrom mt-auto" data-bs-toggle="modal" data-bs-target="#modal5">Ver detalhes</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="comentarios" class="py-5">
+  <div class="container">
+    <h2 class="mb-4 text-center">Deixe seu comentário</h2>
+    <form id="comentarioForm" class="mb-4">
+        <div class="mb-3">
+            <label for="nome" class="form-label">Nome</label>
+            <input type="text" class="form-control" id="nome" required>
+        </div>
+        <div class="mb-3">
+            <label for="mensagem" class="form-label">Comentário</label>
+            <textarea class="form-control" id="mensagem" rows="3" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-marrom">Enviar Comentário</button>
+    </form>
+    <div id="comentariosArea"></div>
+  </div>
+</section>
+
+<footer class="text-center py-4 bg-marrom text-white">
+    <p>© 2025 Ana Beatriz Lopes</p>
+</footer>
+
+
+<div class="modal fade" id="modal1" tabindex="-1" aria-labelledby="modal1Label" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-marrom text-white">
+        <h5 class="modal-title" id="modal1Label">Elaborando Testes</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body text-center">
+        <img src="img/Elaborandotestes.jpg" class="img-fluid mb-3">
+        <p>Nesta atividade aprofundamos o processo de elaboração e execução de testes. Aprendemos a planejar os testes, definir critérios de aceitação e validar resultados.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal2" tabindex="-1" aria-labelledby="modal2Label" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-marrom text-white">
+        <h5 class="modal-title" id="modal2Label">Cronograma TCC</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body text-center">
+        <img src="img/cronograma tcc.jpg" class="img-fluid mb-3">
+        <p>Planejamos um projeto técnico completo, organizando pesquisas, tarefas e prazos conforme normas ABNT. Aprendemos a estruturar cronogramas e etapas do trabalho.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal3" tabindex="-1" aria-labelledby="modal3Label" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-marrom text-white">
+        <h5 class="modal-title" id="modal3Label">Viagens do Sonho</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body text-center">
+        <img src="img/ViagensdosSonhos.jpg" class="img-fluid mb-3">
+        <p>Nesta atividade exploramos organização de conteúdo visual e textual para apresentar ideias de viagens, utilizando técnicas de design e planejamento de layout.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal4" tabindex="-1" aria-labelledby="modal4Label" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-marrom text-white">
+        <h5 class="modal-title" id="modal4Label">Sistema de Cadastro</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body text-center">
+        <img src="img/sistema de cadastro- aula 3.jpg" class="img-fluid mb-3">
+        <p>Desenvolvemos um sistema de cadastro básico, estruturando formulários, validando informações e armazenando dados de forma organizada.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modal5" tabindex="-1" aria-labelledby="modal5Label" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-marrom text-white">
+        <h5 class="modal-title" id="modal5Label">Site Academia</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body text-center">
+        <img src="img/Fitclass.jpg" class="img-fluid mb-3">
+        <p>Criamos a estrutura inicial de um site para academia, organizando páginas, menus e seções visuais, com foco na experiência do usuário e apresentação de conteúdos.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+<script src="comentarios.js"></script>
+</body>
+</html>

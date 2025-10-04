@@ -1,0 +1,114 @@
+:root {
+    --rosa-bebe: #F8C8DC;
+    --marrom: #381903;
+    --texto: #000000;
+}
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--texto);
+    background-color: var(--rosa-bebe);
+    scroll-behavior: smooth;
+    padding-top: 70px; 
+}
+
+.navbar.bg-marrom {
+    background-color: var(--marrom) !important;
+}
+.navbar .nav-link, 
+.navbar .navbar-brand {
+    color: #fff !important;
+}
+
+#hero {
+    background: url('img/Portifólio\ para\ ugc\ creator\ delicado\ com\ orçamento\ e\ valores.jpg') center top/cover no-repeat;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+}
+#hero h1, 
+#hero p {
+    color: var(--marrom);
+}
+
+.section-atividade {
+    padding: 80px 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    margin-bottom: 30px;
+    background-color: var(--rosa-bebe);
+    transition: all 0.8s ease;
+    opacity: 0;
+    transform: translateY(20px);
+}
+.section-atividade.fade-in {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+h2 {
+    color: var(--marrom);
+    margin-bottom: 20px;
+}
+
+footer {
+    background-color: var(--marrom);
+    color: white;
+}
+
+.card {
+    transition: all 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+.img-hover:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: all 0.4s ease;
+}
+
+.btn-marrom {
+    background-color: var(--marrom);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+.btn-marrom:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    background-color: #4b2610;
+}
+
+.modal-body .btn-marrom {
+    display: block;
+    margin: 20px auto 0 auto;
+    width: fit-content;
+}
+
+.toast-body {
+    font-weight: 500;
+}
+
+.carousel-inner img {
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.comentario-item {
+    background-color: #ffe6f0;
+    border: 1px solid #d3a2a3;
+    color: #5b3a27;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+}
